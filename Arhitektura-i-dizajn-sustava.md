@@ -1,4 +1,4 @@
-# Arhitektura sustava
+# 4. Arhitektura sustava
 
 ## Opis arhitekture
 
