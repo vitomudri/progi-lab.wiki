@@ -1,5 +1,3 @@
-# 4. Arhitektura i dizajn sustava
-
 ## 4.1 Arhitektura sustava
 
 ### Opis arhitekture
