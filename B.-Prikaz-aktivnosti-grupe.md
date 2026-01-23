@@ -1,4 +1,4 @@
-#Dnevnik sastajanja
+# Dnevnik sastajanja
 
 1. sastanak
 * Datum: 9. listopada 2025.
@@ -54,19 +54,6 @@
 > * dogovor oko testiranja sustava i izrade testnih slučajeva
 > * provjera i dovršetak projektne dokumentacije
 
-
-# Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
-
-# Tablica aktivnosti
-
-_**Kontinuirano osvježavanje**_
-
-## Raspodjela rada po komponentama
-
 ## Raspodjela rada po komponentama
 
 | Komponenta / Aktivnost | Vito Mudri (sati) | Lara Lalić (sati) | Korina Topić (sati) | Mia Zoroja Odrčić (sati) | Lara Kustić (sati) | David Ister (sati) |
@@ -99,3 +86,8 @@ _**Kontinuirano osvježavanje**_
 | Izrada početne stranice |  | 6 |  |  | 4 |  |
 | Izrada prezentacije |  | 4 |  |  | 1 |  |
 | Dokumentacija (Wiki, opisi, dijagrami) |  |  |  | 12 | 4 |  |
+
+# Ključni izazovi i rješenja
+
+Tijekom izrade projekta tim se susreo s nekoliko izazova, među kojima su se istaknuli provođenje ispitivanja aplikacije, učenje novih programskih biblioteka i alata te izrada dokumentacije, s obzirom na to da u početku nije bilo jasno kako je strukturirati i pravilno izraditi. Dodatno vrijeme bilo je potrebno za istraživanje, rješavanje tehničkih problema i konfiguraciju alata za testiranje, što je povremeno usporavalo napredak projekta. Unatoč tome, izazovi su uspješno savladani kroz suradnju članova tima i postupno usvajanje novih znanja. Kroz rad na projektu stečeno je vrijedno iskustvo u automatiziranom testiranju, organizaciji rada i izradi tehničke dokumentacije, što će biti korisno u budućem radu.
+
