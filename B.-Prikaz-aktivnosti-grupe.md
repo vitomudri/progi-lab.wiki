@@ -65,48 +65,37 @@
 
 _**Kontinuirano osvježavanje**_
 
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
+## Raspodjela rada po komponentama
 
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
+## Raspodjela rada po komponentama
 
-
-# Dijagram pregleda promjena 
-
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
-
-# Kjučni izazovi i rješenja
-
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
-
-
+| Komponenta / Aktivnost | Vito Mudri (sati) | Lara Lalić (sati) | Korina Topić (sati) | Mia Zoroja Odrčić (sati) | Lara Kustić (sati) | David Ister (sati) |
+|------------------------|------------------|------------------|---------------------|-------------------------|--------------------|--------------------|
+| Upravljanje projektom | 20 |  |  |  |  |  |
+| Opis projektnog zadatka |  |  |  | 2 |  |  |
+| Funkcionalni zahtjevi | 3 |  |  |  |  |  |
+| Opis pojedinih obrazaca | 3 |  |  |  |  |  |
+| Dijagram obrazaca |  |  |  | 3 |  |  |
+| Sekvencijski dijagrami |  |  |  | 2 |  |  |
+| Opis ostalih zahtjeva |  |  |  |  |  |  |
+| Arhitektura i dizajn sustava | 6 | 2 |3 | 1 |1  | 1 |
+| Baza podataka | 8 |  |  | 6 |  | 6 |
+| Dijagram razreda |  |  |  | 2 |  |  |
+| Dijagram stanja |  |  |  | 3 |  |  |
+| Dijagram aktivnosti |  |  |  | 1 |  |  |
+| Dijagram komponenti |  |  |  | 2 |  |  |
+| Korištene tehnologije i alati | 2 |  | 3 |  |  |  |
+| Ispitivanje programskog rješenja | 4 |  |  | 1 |  | 1 |
+| Dijagram razmještaja |  |  |  | 2 |  |  |
+| Upute za puštanje u pogon |  |  |  | 2 |  | |
+| Dnevnik sastajanja |  |  |  | 1 |  |  |
+| Zaključak i budući rad |  | 1 |  | 1 | 1 |  |
+| Popis literature |  | 1 |  | 1 |  |  |
+| Izrada backend dijela aplikacije |40 |  | 40 |  |  | 30 |
+| Izrada baze podataka | 10 |  |  | 10 |  | 10|
+| Spajanje s bazom podataka | 8 |  |  |  |  | 7|
+| Frontend – korisničko sučelje |  | 15 | 5 |  |10|  |
+| Frontend – autentikacija i stranice |  | 8 | 5 |  | 6 |  |
+| Izrada početne stranice |  | 6 |  |  | 4 |  |
+| Izrada prezentacije |  | 4 |  |  | 1 |  |
+| Dokumentacija (Wiki, opisi, dijagrami) |  |  |  | 12 | 4 |  |
