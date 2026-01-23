@@ -1,13 +1,10 @@
 TO DO 
 
 #Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
 
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: 15. listopada 2021.
+* Prisustvovali: D.Ister, V.Mudri, M.Zoroja Odrčić, K.Topić, L.Lalić, L.Kustić
 * Teme sastanka:
 > * opis prve teme npr.
 >> * LOŠE dogovor načina komunikacije 
