@@ -82,13 +82,13 @@ _**Kontinuirano osvježavanje**_
 | Baza podataka | 8 |  |  | 6 |  | 6 |
 | Dijagram razreda |  |  |  | 2 |  |  |
 | Dijagram stanja |  |  |  | 3 |  |  |
-| Dijagram aktivnosti |  |  |  | 1 |  |  |
-| Dijagram komponenti |  |  |  | 2 |  |  |
+| Dijagram aktivnosti |  | 2 |  |  |  |  |
+| Dijagram komponenti |  |  |  |  | 2 |  |
 | Korištene tehnologije i alati | 2 |  | 3 |  |  |  |
 | Ispitivanje programskog rješenja | 4 |  |  | 1 |  | 1 |
 | Dijagram razmještaja |  |  |  | 2 |  |  |
 | Upute za puštanje u pogon |  |  |  | 2 |  | |
-| Dnevnik sastajanja |  |  |  | 1 |  |  |
+| Dnevnik sastajanja |  |  |  |  | 1 |  |
 | Zaključak i budući rad |  | 1 |  | 1 | 1 |  |
 | Popis literature |  | 1 |  | 1 |  |  |
 | Izrada backend dijela aplikacije |40 |  | 40 |  |  | 30 |
