@@ -1,22 +1,59 @@
-TO DO 
-
 #Dnevnik sastajanja
 
 1. sastanak
-* Datum: 15. listopada 2021.
+* Datum: 9. listopada 2025.
 * Prisustvovali: D.Ister, V.Mudri, M.Zoroja Odrčić, K.Topić, L.Lalić, L.Kustić
 * Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
+> * upoznavanje članova tima
+> * dogovor načina komunikacije: uspostavljena Discord grupa
+> * određivanje voditelja i imena tima
+
 2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: 15. listopada 2025.
+* Prisustvovali: D.Ister, V.Mudri, M.Zoroja Odrčić, K.Topić, L.Lalić, L.Kustić
 * Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+> * dogovor o inicijalnom planu projekta
+> * odlučivanje o imenu projekta
+> * definiranje uloga članova (backend, frontend, baze)
+> * definiranje tehnologija koje će se koristiti
+
+3. sastanak
+* Datum: 23. listopada 2025.
+* Prisustvovali: D.Ister, V.Mudri, M.Zoroja Odrčić, K.Topić, L.Lalić, L.Kustić
+* Teme sastanka:
+> * definicija i podjela zadataka
+> * detaljna razrada funkcijskih i nefunkcijskih zahtjeva platforme
+> * početak rada
+
+4. sastanak
+* Datum: 3. studenoga 2025.
+* Prisustvovali: D.Ister, V.Mudri, M.Zoroja Odrčić, K.Topić, L.Lalić, L.Kustić
+* Teme sastanka:
+> * dogovor o implementaciji login sustava i autentifikacije
+> * razrada arhitekture backend servisa i povezivanje s bazom podataka
+
+5. sastanak
+* Datum: 10. studenoga 2025.
+* Prisustvovali: D.Ister, V.Mudri, M.Zoroja Odrčić, K.Topić, L.Lalić, L.Kustić
+* Teme sastanka:
+> * pregled dosadašnjeg napretka u implementaciji projekta
+> * dogovor oko integracije vanjskih servisa
+> * usklađivanje projektne dokumentacije s implementiranim dijelovima
+
+6. sastanak
+* Datum: 8. prosinca 2025.
+* Prisustvovali: D.Ister, V.Mudri, M.Zoroja Odrčić, K.Topić, L.Lalić, L.Kustić
+* Teme sastanka:
+> * planiranje daljnjih razvojnih koraka i raspodjela novih zadataka
+
+7. sastanak
+* Datum: 9. siječnja 2021.
+* Prisustvovali: D.Ister, V.Mudri, M.Zoroja Odrčić, K.Topić, L.Lalić, L.Kustić
+* Teme sastanka:
+> * pregled funkcionalnosti alfa verzije aplikacije
+> * dogovor oko testiranja sustava i izrade testnih slučajeva
+> * provjera i dovršetak projektne dokumentacije
+
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
