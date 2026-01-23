@@ -54,6 +54,9 @@
 > * dogovor oko testiranja sustava i izrade testnih slučajeva
 > * provjera i dovršetak projektne dokumentacije
 
+## Plan rada
+<img width="1237" height="615" alt="vremenski_okvir_razvoja_projekta" src="https://github.com/user-attachments/assets/beae80bb-d16b-4d80-bc4a-7f4015bd6b9b" />
+
 ## Raspodjela rada po komponentama
 
 | Komponenta / Aktivnost | Vito Mudri (sati) | Lara Lalić (sati) | Korina Topić (sati) | Mia Zoroja Odrčić (sati) | Lara Kustić (sati) | David Ister (sati) |
