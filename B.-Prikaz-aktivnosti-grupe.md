@@ -77,18 +77,18 @@ _**Kontinuirano osvježavanje**_
 | Opis pojedinih obrazaca | 3 |  |  |  |  |  |
 | Dijagram obrazaca |  |  |  | 3 |  |  |
 | Sekvencijski dijagrami |  |  |  | 2 |  |  |
-| Opis ostalih zahtjeva |  |  |  |  |  |  |
+| Opis ostalih zahtjeva |  | 1 |  |  |  | 1 |
 | Arhitektura i dizajn sustava | 6 | 2 |3 | 1 |1  | 1 |
 | Baza podataka | 8 |  |  | 6 |  | 6 |
-| Dijagram razreda |  |  |  | 2 |  |  |
-| Dijagram stanja |  |  |  | 3 |  |  |
-| Dijagram aktivnosti |  | 2 |  |  |  |  |
-| Dijagram komponenti |  |  |  |  | 2 |  |
+| Dijagram razreda |  | 1 |  | 2 |  |  |
+| Dijagram stanja |  |  | 1 | 3 |  |  |
+| Dijagram aktivnosti |  | 2 |  | 1 |  |  |
+| Dijagram komponenti |  | 1 |  |  | 2 |  |
 | Korištene tehnologije i alati | 2 |  | 3 |  |  |  |
 | Ispitivanje programskog rješenja | 4 |  |  | 1 |  | 1 |
-| Dijagram razmještaja |  |  |  | 2 |  |  |
-| Upute za puštanje u pogon |  |  |  | 2 |  | |
-| Dnevnik sastajanja |  |  |  |  | 1 |  |
+| Dijagram razmještaja |  | 1 |  | 2 |  |  |
+| Upute za puštanje u pogon |  | 1 |  | 2 |  | |
+| Dnevnik sastajanja | 1 |  |  |  | 1 |  |
 | Zaključak i budući rad |  | 1 |  | 1 | 1 |  |
 | Popis literature |  | 1 |  | 1 |  |  |
 | Izrada backend dijela aplikacije |40 |  | 40 |  |  | 30 |
